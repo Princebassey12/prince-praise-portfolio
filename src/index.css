@@ -1,0 +1,148 @@
+
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #F5F0E5;
+  background: #071426;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background: #071426;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: clip;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  max-width: 100%;
+}
+
+a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  .portfolio {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 40px);
+    max-width: 100%;
+  }
+
+  .hero-copy,
+  .book-area {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .book {
+    width: 100%;
+    max-width: 540px;
+    min-width: 0;
+    margin-inline: auto;
+    transform: none;
+  }
+
+  .book-page {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .topbar,
+  .footer {
+    width: calc(100% - 40px);
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero,
+  .topbar,
+  .footer {
+    width: calc(100% - 28px);
+  }
+
+  .hero-copy h1 {
+    overflow-wrap: break-word;
+  }
+
+  .book {
+    grid-template-columns: 14px minmax(0, 1fr);
+  }
+
+  .book-page {
+    padding-inline: 10px;
+  }
+
+  .page-content,
+  .page-content h2,
+  .page-content h3,
+  .page-content p {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .page-top,
+  .page-bottom {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  .book-controls {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+}
