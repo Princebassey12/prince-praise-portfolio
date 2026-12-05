@@ -45,21 +45,12 @@ const CORE_SKILLS = ['Data Analysis & Reporting', 'HR Data Management', 'Data Va
    (import cert1 from './assets/cert1.jpg') and put image: cert1. Example entry:
    { title: 'Certificate name', issuer: 'Who gave it', date: 'Nov 2026', image: cert1, link: 'https://link' }, */
 const CERTS = [
-  {
-    title: 'Artificial Intelligence: From Zero to Advanced Use',
-    issuer: 'Cursa',
-    date: 'Nov 2026',
-    image: '/certs/cert1.jpg',
-    link: '/certs/cert1.jpg'
-  },
-  {
-    title: 'Data Science & Analytics',
-    issuer: 'HP LIFE – HP Foundation',
-    date: 'Nov 2026',
-    image: '/certs/cert2.jpg',
-    link: '/certs/cert2.jpg'
-  },
+  { title: 'Data Science & Analytics', issuer: 'HP LIFE · HP Foundation', date: 'Nov 2026', image: '/certs/cert2.jpg', link: '/certs/cert2.jpg' },
+  { title: 'Artificial Intelligence: From Zero to Advanced Use', issuer: 'Cursa', date: 'Nov 2026', image: '/certs/cert1.jpg', link: '/certs/cert1.jpg' },
 ]
+
+/* Pictures for the What I do section: put your own screenshots in public/services/ with these names
+   (web.jpg, mobile.jpg, data.jpg, python.jpg, seo.jpg, entry.jpg). Any picture that is missing falls back to a drawing. */
 const SERVICES = [
   { kind: 'web', image: '/services/web.jpg', t: 'Websites and web apps', p: 'Fast, responsive sites and small web apps, built from your content and your goals.', tags: ['React', 'Vite', 'JavaScript', 'HTML and CSS'] },
   { kind: 'mobile', image: '/services/mobile.jpg', t: 'Mobile app development', p: 'Mobile-friendly apps that work on small screens first.', tags: ['Cross-platform', 'Mobile-first UI'] },
@@ -303,6 +294,7 @@ export default function App() {
 
       <main>
         <section className="hero" id="home">
+          <div className="lt" aria-hidden="true"><small>Local time</small><b>{time}</b></div>
           <div className="photo">
             <img src={princePicture} alt="Portrait of Prince Praise" />
           </div>

@@ -82,7 +82,6 @@ header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;
 
 /* about details, why choose me, labels */
 .abt{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem 4rem;margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--line)}
-.abt-photo{display:block;width:min(100%,320px);aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;border-radius:10px;box-shadow:12px 12px 0 var(--orange);margin:0 0 2.6rem}
 .abt-text h3{font-size:1.5rem;margin-bottom:.6rem;color:var(--orange)}
 .abt-text p{color:var(--mute);max-width:56ch;margin-bottom:1.8rem}
 .abt-list>div{padding:1rem 0;border-top:1px solid var(--line)}
@@ -137,9 +136,6 @@ header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;
 @keyframes grow{from{transform:scale(0)}}
 @keyframes draw{to{stroke-dashoffset:0}}
 
-.svimg{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:8px;display:block}
-.card:has(.svimg),.sviz:has(.svimg){padding:0}
-
 /* process: rows that light up as you scroll */
 .steps{margin-top:3.5rem;border-top:1px solid var(--line)}
 .stp{display:grid;grid-template-columns:5rem 1fr 2fr;gap:1rem 2rem;align-items:baseline;padding:2rem 1.2rem;border-bottom:1px solid var(--line);transition:background .45s var(--ease),color .45s var(--ease)}
@@ -186,14 +182,6 @@ header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;
 .tl h3{font-size:clamp(1.6rem,3.2vw,2.4rem);margin-bottom:.4rem}
 .tl small{display:block;color:var(--mute);font:500 1rem var(--b);text-transform:none;letter-spacing:0;margin-bottom:.9rem}
 .tl p{color:var(--mute);max-width:56ch}
-
-.skh{font-size:1.5rem;color:var(--orange);margin:3rem 0 1.2rem}
-.skh:first-of-type{margin-top:0}
-.sum{font:500 clamp(1.1rem,2vw,1.4rem)/1.5 var(--b);max-width:60ch}
-.pt{color:var(--mute);max-width:56ch;position:relative;padding-left:1.1rem;margin-bottom:.35rem}
-.pt::before{content:"–";position:absolute;left:0;color:var(--orange)}
-.skills{margin-top:0}
-.skills span{font-size:1rem;padding:.3rem 1rem}
 
 /* certification cards */
 .certs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
